@@ -1,0 +1,224 @@
+body {
+    background-color: #f0f8ff;
+    font-family: 'Segoe UI', sans-serif;
+}
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #2196F3 !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    padding: 60px 0 20px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    font-weight: 800; /*gras*/
+    color: #1a1a2e;
+}
+.hero-section p {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+
+.btn-hero {
+    background-color: #2196F3;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s;
+}
+.btn-hero:hover { /*HOVER : quand souris passe dessus*/
+    background-color: #1976D2;
+    color: white;
+    transform: translateY(-2px);
+}
+/* Décorations arrière-plan */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 300px;
+    height: 300px;
+    background: rgba(33, 150, 243, 0.1);
+    border-radius: 50%;
+    z-index: 0;
+}
+.doctor-image{
+    position: relative;
+    max-width: 55%; 
+    height: 30%;
+    z-index: 2; /*mets l’image au-dessus des éléments avec z-index plus petit*/
+}
+
+/* ===== CARDS SERVICES ===== */
+.card-service {
+    border: none;
+    border-radius: 20px;
+    padding: 30px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.card-service:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.card-blue  { background-color: #e3f2fd; border: 1.5px solid #90caf9 !important; }
+.card-green { background-color: #e8f5e9; border: 1.5px solid #a5d6a7 !important; }
+.card-pink  { background-color: #fce4ec; border: 1.5px solid #f48fb1 !important; }
+.card-yellow  { background-color: #fff8e1; border: 2px solid #ffe082 !important; }
+.card-purple  { background-color: #f3e5f5; border: 2px solid #ce93d8 !important; }
+.card-cyan    { background-color: #e0f7fa; border: 2px solid #80deea !important; }
+
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* ===== SECTION RESERVATION ===== */
+.section-rdv {
+    background: linear-gradient(135deg, #e0f7fa, #e8f5e9);
+    border-radius: 20px;
+    padding: 40px;
+    margin: 40px 0;
+}
+.section-rdv h3 {
+    font-weight: 800;
+    color: #1a1a2e;
+}
+
+/* ===== FOOTER ===== */
+.footer-custom {
+    background-color: #1a1a2e;
+    color: #aaa;
+    padding: 20px 0;
+}
+/*si j'ai ajouter un lien comme : <a href="#">Contact</a> */
+.footer-custom a {
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 10px;
+}
+.footer-custom a:hover {
+    color: white;
+}
+
+/* ===== FORMULAIRES ===== */
+.form-control {
+    border-radius: 10px;
+    border: 2px solid #e0e0e0;
+    padding: 10px 15px;
+}
+
+.form-control:focus {
+    border-color: #2196F3;
+    box-shadow: none;
+}
+
+/* ===== CARDS GÉNÉRALES ===== */
+.card {
+    background: white !important;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+
+}
+
+/*--------------LOGIN + REGISTER PAGE --------------------------------*/
+.auth-page{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #e3f2fd, #f0f8ff);
+}
+.auth-page .card {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+    
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(110, 6, 6, 0.08);
+    border: none;
+    /*animation: fadeIn 0.4s ease-in-out;*/
+}
+.auth-page h2 {
+    font-weight: 700;
+    color: #1a1a2e;
+}
+.auth-page .btn-primary {
+
+    background-color: #2196F3;
+    border: none;
+    border-radius: 30px;
+    padding: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.auth-page .btn-primary:hover {
+    background-color: #1976D2;
+    transform: translateY(-2px);
+}
+.auth-page a {
+    color: #2196F3;
+    text-decoration: none;
+}
+.auth-page a:hover {
+    text-decoration: underline;
+}
+
+/* ------ CARDS ACTIONS ADMIN ------ */
+.card-action {
+    background: white !important;
+    border-radius: 15px;
+    border: none;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card-action:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card-action-icon {
+    font-size: 2rem;
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+/* Couleurs des icônes */
+.icon-blue   { background: #e3f2fd; }
+.icon-green  { background: #e8f5e9; }
+.icon-pink   { background: #fce4ec; }
+.icon-yellow { background: #fff8e1; }
+
+/* ------- STATS CARDS ADMIN --------- */
+.card-stat {
+    background: white !important;
+    border-radius: 15px;
+    border: none;
+    padding: 25px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card-stat-blue   { border-top: 4px solid #2196F3; }
+.card-stat-green  { border-top: 4px solid #4caf50; }
+.card-stat-orange { border-top: 4px solid #ff9800; }
+.card-stat-pink   { border-top: 4px solid #e91e63; }
+.card-stat-purple { border-top: 4px solid #9c27b0; }
